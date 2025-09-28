@@ -1,0 +1,4 @@
+# Node dependencies
+node_modules/
+gui-client/node_modules/
+sseClient/node_modules/
